@@ -1,0 +1,8 @@
+
+{
+  "name": "Kevin&Care",
+  "description": "A premium wellness marketplace and health products platform focusing on organic living, supplements, and holistic care.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
